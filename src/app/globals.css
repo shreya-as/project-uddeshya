@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1d2b2a;
+  --color-teal: #1f5f5b;
+  --color-teal-dark: #164542;
+  --color-clay: #c8623f;
+  --color-sun: #e8b04b;
+  --color-cream: #fbf7f0;
+  --color-sand: #f1e8da;
+  --font-sans: var(--font-open-sans), system-ui, sans-serif;
+  --font-display: var(--font-oswald), Impact, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+.prose-p p + p {
+  margin-top: 1rem;
+}
